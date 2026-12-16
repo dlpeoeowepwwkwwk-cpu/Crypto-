@@ -13,7 +13,7 @@ from telegram import Update
 from telegram.constants import ChatAction
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9014772615:AAGYQKzmyfX8StUKMuzHkfuxOrX_fhMRBxM").strip()
 BINANCE_BASE = "https://fapi.binance.com"
 MAX_CANDLES = int(os.getenv("MAX_CANDLES", "100000"))
 MAX_RANGE_DAYS = int(os.getenv("MAX_RANGE_DAYS", "365"))
