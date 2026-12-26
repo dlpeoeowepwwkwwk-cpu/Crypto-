@@ -110,7 +110,7 @@ async def chart(update, context):
 
 def main():
     from telegram.ext import Application, CommandHandler
-    app = Application.builder().token(os.environ["8580469551:AAGusSsFU5o7s0u47iGfsU0OD52qPdQwNe0"]).build()
+    app = Application.builder().token(os.environ["BOT_TOKEN"]).build()
     app.add_handler(CommandHandler("chart", chart))
     app.run_polling()
 
